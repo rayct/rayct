@@ -1,9 +1,9 @@
 # Welcome
 
-December 1st, 2026
+December 2nd, 2026
 
 ### Daily Quote:
-> We are like butterflies who flutter for a day and think it is forever.
-> 	- Carl Sagan
+> If I have seen further it is by standing on the shoulders of giants.
+> 	- Isaac Newton
 
 Stay Curious and keep Exploring!
