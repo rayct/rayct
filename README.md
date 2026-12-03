@@ -1,9 +1,9 @@
 # Welcome
 
-December 2nd, 2026
+December 3rd, 2026
 
 ### Daily Quote:
-> The more I study science, the more I believe in God.
-> 	- Albert Einstein
+> The scientist is motivated primarily by curiosity and a desire for truth.
+> 	- Irving Langmuir
 
 Stay Curious and keep Exploring!
