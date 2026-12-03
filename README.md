@@ -3,7 +3,7 @@
 December 3rd, 2026
 
 ### Daily Quote:
-> We are an impossibility in an impossible universe.
-> 	- Ray Bradbury
+> The best way to predict the future is to invent it.
+> 	- Alan Kay
 
 Stay Curious and keep Exploring!
