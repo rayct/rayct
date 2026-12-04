@@ -3,7 +3,7 @@
 December 4th, 2026
 
 ### Daily Quote:
-> Time is an illusion. Lunchtime doubly so.
-> 	- Douglas Adams, *The Hitchhiker's Guide to the Galaxy*
+> Today's science is tomorrow's technology.
+> 	- Edward Teller
 
 Stay Curious and keep Exploring!
