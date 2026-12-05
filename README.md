@@ -1,9 +1,9 @@
 # Welcome
 
-December 4th, 2026
+December 5th, 2026
 
 ### Daily Quote:
-> Today's science is tomorrow's technology.
-> 	- Edward Teller
+> The scientist is not a person who gives the right answers, he’s one who asks the right questions.
+> 	- Claude Lévi-Strauss
 
 Stay Curious and keep Exploring!
