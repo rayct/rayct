@@ -3,7 +3,7 @@
 December 6th, 2026
 
 ### Daily Quote:
-> Absence of evidence is not evidence of absence.
-> 	- Carl Sagan
+> Testing shows the presence, not the absence of bugs.
+> 	- Edsger W. Dijkstra
 
 Stay Curious and keep Exploring!
