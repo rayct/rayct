@@ -1,9 +1,9 @@
 # Welcome
 
-December 5th, 2026
+December 6th, 2026
 
 ### Daily Quote:
-> To confine our attention to terrestrial matters would be to limit the human spirit.
-> 	- Stephen Hawking
+> Absence of evidence is not evidence of absence.
+> 	- Carl Sagan
 
 Stay Curious and keep Exploring!
