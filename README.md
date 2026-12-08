@@ -3,7 +3,7 @@
 December 8th, 2026
 
 ### Daily Quote:
-> Computer science is no more about computers than astronomy is about telescopes.
-> 	- Edsger W. Dijkstra
+> The most incomprehensible thing about the world is that it is comprehensible.
+> 	- Albert Einstein
 
 Stay Curious and keep Exploring!
