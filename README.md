@@ -3,7 +3,7 @@
 December 8th, 2026
 
 ### Daily Quote:
-> All science is either physics or stamp collecting.
-> 	- Ernest Rutherford
+> Computer science is no more about computers than astronomy is about telescopes.
+> 	- Edsger W. Dijkstra
 
 Stay Curious and keep Exploring!
