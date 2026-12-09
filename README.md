@@ -3,7 +3,7 @@
 December 9th, 2026
 
 ### Daily Quote:
-> I think we have a great responsibility to understand our role in the universe.
-> 	- Neil deGrasse Tyson
+> The greatest enemy of knowledge is not ignorance, it is the illusion of knowledge.
+> 	- Stephen Hawking
 
 Stay Curious and keep Exploring!
