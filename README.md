@@ -1,9 +1,9 @@
 # Welcome
 
-December 9th, 2026
+December 10th, 2026
 
 ### Daily Quote:
-> The greatest enemy of knowledge is not ignorance, it is the illusion of knowledge.
-> 	- Stephen Hawking
+> The saddest aspect of life right now is that science gathers knowledge faster than society gathers wisdom.
+> 	- Isaac Asimov
 
 Stay Curious and keep Exploring!
