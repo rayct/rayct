@@ -3,7 +3,7 @@
 December 12th, 2026
 
 ### Daily Quote:
-> Any sufficiently advanced technology is indistinguishable from magic.
-> 	- Arthur C. Clarke
+> We can only see a short distance ahead, but we can see plenty there that needs to be done.
+> 	- Alan Turing
 
 Stay Curious and keep Exploring!
