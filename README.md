@@ -1,9 +1,9 @@
 # Welcome
 
-December 11th, 2026
+December 12th, 2026
 
 ### Daily Quote:
-> He who is fixed to a star does not change his mind.
-> 	- Leonardo da Vinci
+> Science is the acceptance of what works and the rejection of what does not. That needs more courage than we might think.
+> 	- Jacob Bronowski
 
 Stay Curious and keep Exploring!
