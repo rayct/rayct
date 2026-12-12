@@ -3,7 +3,7 @@
 December 12th, 2026
 
 ### Daily Quote:
-> Science is the acceptance of what works and the rejection of what does not. That needs more courage than we might think.
-> 	- Jacob Bronowski
+> Any sufficiently advanced technology is indistinguishable from magic.
+> 	- Arthur C. Clarke
 
 Stay Curious and keep Exploring!
