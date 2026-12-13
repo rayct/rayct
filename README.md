@@ -1,9 +1,9 @@
 # Welcome
 
-December 12th, 2026
+December 13th, 2026
 
 ### Daily Quote:
-> The good thing about science is that it’s self-correcting.
-> 	- Neil deGrasse Tyson
+> Extraordinary claims require extraordinary evidence.
+> 	- Carl Sagan
 
 Stay Curious and keep Exploring!
