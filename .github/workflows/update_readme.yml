@@ -1,55 +1,109 @@
+
 name: Update README Daily
 
 on:
   schedule:
-    - cron: "0 0 * * *"  # Run daily at midnight UTC
-  workflow_dispatch:  # Allows manual triggering
+    - cron: "0 0,23 * * *"  # UK midnight: GMT or BST
+  workflow_dispatch:
 
 permissions:
-  contents: write  # required for the push step below
+  contents: write
 
 concurrency:
   group: update-readme
-  cancel-in-progress: false  # queue overlapping runs instead of racing on git push
+  cancel-in-progress: false
 
 jobs:
   update-readme:
     runs-on: ubuntu-latest
+
+    env:
+      TZ: Europe/London
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v6
+        with:
+          persist-credentials: true
+
+      # GitHub cron uses UTC, so only proceed when
+      # the current UK local hour is midnight.
+      - name: Check UK midnight
+        id: uk-time
+        shell: bash
+        run: |
+          if [[ "$GITHUB_EVENT_NAME" == "schedule" ]]; then
+            UK_HOUR=$(TZ=Europe/London date +%H)
+
+            if [[ "$UK_HOUR" != "00" ]]; then
+              echo "Not UK midnight. Skipping this scheduled run."
+              echo "run=false" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          fi
+
+          echo "run=true" >> "$GITHUB_OUTPUT"
+          echo "Proceeding at UK time: $(date)"
 
       - name: Set up Python
+        if: steps.uk-time.outputs.run == 'true'
         uses: actions/setup-python@v6
         with:
           python-version: "3.x"
 
+      # Import the dedicated automation GPG signing key.
+      - name: Import GPG signing key
+        if: steps.uk-time.outputs.run == 'true'
+        uses: crazy-max/ghaction-import-gpg@v7
+        with:
+          gpg_private_key: ${{ secrets.GPG_PRIVATE_KEY }}
+          passphrase: ${{ secrets.GPG_PASSPHRASE }}
+          git_user_signingkey: true
+          git_commit_gpgsign: true
+
       - name: Debug Git Status
+        if: steps.uk-time.outputs.run == 'true'
         run: |
           git status
           git log -1
 
-      - name: Print current time
-        run: date
-
-      - name: Print detailed current time
-        run: date +"%d-%m-%Y %H:%M:%S %Z"
-      
+      - name: Print UK current time
+        if: steps.uk-time.outputs.run == 'true'
+        run: |
+          date
+          date +"%d-%m-%Y %H:%M:%S %Z %z"
 
       - name: Run update script
+        if: steps.uk-time.outputs.run == 'true'
         run: python update_readme.py
 
-      - name: Commit and push changes
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit and push signed changes
+        if: steps.uk-time.outputs.run == 'true'
+        shell: bash
         run: |
-          git config user.name "GitHub Actions Bot"
-          git config user.email "actions@github.com"
-          git remote set-url origin https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}
-          git add README.md quotes.txt .quote_state.json
+          set -euo pipefail
+
+          # Use the identity associated with the registered GPG key.
+          git config user.name "Raymond Turner"
+          git config user.email "rayct@icloud.com"
+
+          # Stage the files managed by the update script.
+          git add -A -- README.md quotes.txt .quote_state.json
+
           if git diff --cached --quiet; then
             echo "No changes to commit"
           else
-            git commit -m "Daily update: $(date)"
-            git push
+            COMMIT_DATE=$(date '+%a %d %b %Y %H:%M:%S %Z')
+
+            git commit -S -m "Daily update: ${COMMIT_DATE}"
+
+            echo "Verifying local commit signature..."
+            git verify-commit HEAD
+
+            echo "Pushing signed commit..."
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+
+            echo "Signed commit pushed successfully."
+            git log -1 --show-signature
           fi
+
