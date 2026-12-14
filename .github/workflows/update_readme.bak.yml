@@ -1,0 +1,55 @@
+name: Update README Daily
+
+on:
+  schedule:
+    - cron: "0 0 * * *"  # Run daily at midnight UTC
+  workflow_dispatch:  # Allows manual triggering
+
+permissions:
+  contents: write  # required for the push step below
+
+concurrency:
+  group: update-readme
+  cancel-in-progress: false  # queue overlapping runs instead of racing on git push
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.x"
+
+      - name: Debug Git Status
+        run: |
+          git status
+          git log -1
+
+      - name: Print current time
+        run: date
+
+      - name: Print detailed current time
+        run: date +"%d-%m-%Y %H:%M:%S %Z"
+      
+
+      - name: Run update script
+        run: python update_readme.py
+
+      - name: Commit and push changes
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "GitHub Actions Bot"
+          git config user.email "actions@github.com"
+          git remote set-url origin https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}
+          git add README.md quotes.txt .quote_state.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Daily update: $(date)"
+            git push
+          fi
