@@ -1,9 +1,9 @@
 # Welcome
 
-December 13th, 2026
+December 14th, 2026
 
 ### Daily Quote:
-> Perspective is worth 80 IQ points.
-> 	- Alan Kay
+> The universe is not only stranger than we imagine, it is stranger than we can imagine.
+> 	- J.B.S. Haldane
 
 Stay Curious and keep Exploring!
