@@ -3,7 +3,7 @@
 December 14th, 2026
 
 ### Daily Quote:
-> Science is the great antidote to the poison of enthusiasm and superstition.
-> 	- Adam Smith
+> Science is nothing but perception.
+> 	- Plato
 
 Stay Curious and keep Exploring!
