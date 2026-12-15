@@ -1,9 +1,9 @@
 # Welcome
 
-December 14th, 2026
+December 15th, 2026
 
 ### Daily Quote:
-> Only when the last tree has been cut down, the last fish been caught, and the last stream poisoned, will we realize we cannot eat money.
->      - Cree Indian Prophecy
+> Programs must be written for people to read, and only incidentally for machines to execute.
+> 	- Harold Abelson
 
 Stay Curious and keep Exploring!
