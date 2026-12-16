@@ -1,9 +1,9 @@
 # Welcome
 
-December 15th, 2026
+December 16th, 2026
 
 ### Daily Quote:
-> An experiment is a question which science poses to Nature, and a measurement is the recording of Nature’s answer.
-> 	- Max Planck
+> Look deep into nature, and then you will understand everything better.
+> 	- Albert Einstein
 
 Stay Curious and keep Exploring!
