@@ -1,9 +1,9 @@
 # Welcome
 
-December 16th, 2026
+December 17th, 2026
 
 ### Daily Quote:
-> Look deep into nature, and then you will understand everything better.
-> 	- Albert Einstein
+> What I cannot create, I do not understand.
+> 	- Richard P. Feynman
 
 Stay Curious and keep Exploring!
