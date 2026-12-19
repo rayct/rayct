@@ -1,9 +1,9 @@
 # Welcome
 
-December 18th, 2026
+December 19th, 2026
 
 ### Daily Quote:
-> Only those who attempt the absurd can achieve the impossible.
-> 	- Albert Einstein
+> What we observe is not nature itself, but nature exposed to our method of questioning.
+> 	- Werner Heisenberg
 
 Stay Curious and keep Exploring!
