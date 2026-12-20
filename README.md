@@ -3,7 +3,7 @@
 December 20th, 2026
 
 ### Daily Quote:
-> The purpose of computing is insight, not numbers.
-> 	- Richard Hamming
+> It is strange that only extraordinary men make the discoveries, which later appear so easy and simple.
+> 	- Georg C. Lichtenberg
 
 Stay Curious and keep Exploring!
