@@ -3,8 +3,8 @@ name: Update README Daily
 
 on:
   schedule:
-    - cron: "0 0 * * *"  # UK midnight: GMT or BST
-      timezone: "Europe/London"
+    - cron: "0 0 * * *"   # midnight UTC = midnight GMT (winter)
+    - cron: "0 23 * * *"  # 23:00 UTC = midnight BST (summer)
   workflow_dispatch:
 
 permissions:
