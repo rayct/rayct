@@ -3,7 +3,7 @@
 December 20th, 2026
 
 ### Daily Quote:
-> I don't know anything, but I do know that everything is interesting if you go into it deeply enough.
-> 	- Richard Feynman
+> Historically when humans play God, it never goes well - God always wins.
+>      - @emmar-h2025
 
 Stay Curious and keep Exploring!
