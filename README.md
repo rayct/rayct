@@ -3,7 +3,7 @@
 December 21st, 2026
 
 ### Daily Quote:
-> We live in a society exquisitely dependent on science and technology, in which hardly anyone knows anything about science and technology.
-> 	- Carl Sagan
+> The cure for boredom is curiosity. There is no cure for curiosity.
+> 	- Dorothy Parker
 
 Stay Curious and keep Exploring!
