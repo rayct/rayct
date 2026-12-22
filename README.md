@@ -1,9 +1,9 @@
 # Welcome
 
-December 21st, 2026
+December 22nd, 2026
 
 ### Daily Quote:
-> The cure for boredom is curiosity. There is no cure for curiosity.
-> 	- Dorothy Parker
+> In God we trust. All others must bring data.
+> 	- W. Edwards Deming
 
 Stay Curious and keep Exploring!
