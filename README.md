@@ -1,9 +1,9 @@
 # Welcome
 
-December 22nd, 2026
+December 23rd, 2026
 
 ### Daily Quote:
-> In God we trust. All others must bring data.
-> 	- W. Edwards Deming
+> The day science begins to study non-physical phenomena, it will make more progress in one decade than in all the previous centuries of its existence.
+> 	- Nikola Tesla
 
 Stay Curious and keep Exploring!
