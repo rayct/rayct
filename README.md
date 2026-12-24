@@ -3,7 +3,7 @@
 December 24th, 2026
 
 ### Daily Quote:
-> Somewhere, something incredible is waiting to be known.
-> 	- Carl Sagan
+> Science knows no country, because knowledge belongs to humanity, and is the torch which illuminates the world.
+> 	- Louis Pasteur
 
 Stay Curious and keep Exploring!
