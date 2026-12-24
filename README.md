@@ -3,7 +3,7 @@
 December 24th, 2026
 
 ### Daily Quote:
-> Science knows no country, because knowledge belongs to humanity, and is the torch which illuminates the world.
-> 	- Louis Pasteur
+> Science without religion is lame, religion without science is blind.
+> 	- Albert Einstein
 
 Stay Curious and keep Exploring!
