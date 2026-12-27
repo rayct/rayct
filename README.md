@@ -1,9 +1,9 @@
 # Welcome
 
-December 26th, 2026
+December 27th, 2026
 
 ### Daily Quote:
-> The beauty of a flower is a scientific fact.
-> 	- Richard P. Feynman
+> In science, there are no shortcuts to truth.
+> 	- Karl Popper
 
 Stay Curious and keep Exploring!
