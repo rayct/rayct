@@ -165,6 +165,19 @@ def main():
 {blockquote_quote}
 
 Stay Curious and keep Exploring!
+
+### Workflow Commands
+
+```bash
+# Check the most recent workflow runs
+gh run list --limit 5
+
+# Pull the latest daily update
+git pull
+
+# Run the README update manually
+gh workflow run update_readme.yml
+```
 """
     README_FILE.write_text(readme_content, encoding="utf-8")
 
