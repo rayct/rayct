@@ -75,6 +75,21 @@ Alternatively, you can use the GitHub API to trigger a workflow remotely:
 
 ---
 
+### Workflow Commands
+
+```bash
+# Check the most recent workflow runs
+gh run list --limit 5
+
+# Pull the latest daily update
+git pull
+
+# Run the README update manually
+gh workflow run update_readme.yml
+```
+
+---
+
 ### Summary
 - **Use `gh` CLI**: Simpler and more user-friendly for triggering workflows remotely.
 - **Use cURL with GitHub API**: More flexible for automation and advanced use cases.
