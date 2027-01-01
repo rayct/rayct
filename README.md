@@ -1,9 +1,9 @@
 # Welcome
 
-December 31st, 2026
+January 1st, 2027
 
 ### Daily Quote:
-> The universe is under no obligation to make sense to you.
-> 	- Neil deGrasse Tyson
+> Nature uses only the longest threads to weave her patterns.
+> 	- Richard P. Feynman
 
 Stay Curious and keep Exploring!
