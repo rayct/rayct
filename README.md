@@ -1,9 +1,9 @@
 # Welcome
 
-January 1st, 2027
+January 2nd, 2027
 
 ### Daily Quote:
-> Nature uses only the longest threads to weave her patterns.
-> 	- Richard P. Feynman
+> The purpose of computing is insight, not numbers.
+> 	- Richard Hamming
 
 Stay Curious and keep Exploring!
